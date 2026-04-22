@@ -3,12 +3,13 @@
 import java.io.*;
 class emp_high_sal {
     public static void main(String[] args) {
-        String filePath = "Employee.csv"; // Path to the employee file
+        String filePath = "D:\\24kd1a1551\\Java_programs\\java_exercises\\java_prog_lab\\sample_employee.csv"; // Path to the employee file
         String line;
         String highestSalaryEmployee = "";
         double highestSalary = 0.0;
 
         try (BufferedReader br = new BufferedReader(new FileReader(filePath))) {
+            br.readLine(); // Skip header line
             while ((line = br.readLine()) != null) {
                 try {
                     String[] employeeData = line.split(","); // Assuming data is separated by commas
